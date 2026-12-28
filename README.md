@@ -7,15 +7,11 @@
 ---
 ## 🛠️ **Habilidades:**
 - C++
-- SQL básico
 - Linux
 
 ## 🌱 Atualmente aprendendo:
-- Escrita Científica
-- C#
-- PHP
-- JavaScript
-
+- Data Analytics
+- Python
 🎯 Busco experiências que me permitam desenvolver habilidades técnicas enquanto colaboro nas áreas de ciência de dados e tecnologia aplicada a questões sociais.
 
 ## 📪 Contato
